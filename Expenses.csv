@@ -1,0 +1,16 @@
+Date,Category,Amount,Payment_Mode
+2025-01-01,Food,250,UPI
+2025-01-02,Travel,150,Cash
+2025-01-03,Shopping,1200,Card
+2025-01-04,Food,300,UPI
+2025-01-05,Entertainment,500,Card
+2025-01-06,Travel,200,Cash
+2025-01-07,Bills,1500,UPI
+2025-01-08,Food,450,UPI
+2025-01-09,Shopping,800,Card
+2025-01-10,Bills,1000,UPI
+2025-01-11,Food,350,Cash
+2025-01-12,Entertainment,700,Card
+2025-01-13,Travel,250,UPI
+2025-01-14,Food,400,Cash
+2025-01-15,Shopping,1500,Card
